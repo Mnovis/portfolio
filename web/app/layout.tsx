@@ -38,7 +38,6 @@ export const metadata: Metadata = {
 
 const sections = [
   { href: "/#projetos", label: "Projetos" },
-  { href: "/#sites", label: "Sites" },
   { href: "/#stack", label: "Stack" },
   { href: "/#formacao", label: "Formação" },
   { href: "/#contato", label: "Contato" },
