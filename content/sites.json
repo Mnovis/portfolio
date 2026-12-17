@@ -4,8 +4,18 @@
     "name": "Tijolo",
     "niche": "Hamburgueria",
     "summary": "O hambúrguer se monta camada por camada enquanto a página rola, o cardápio troca de cor a cada lanche e o formulário monta o pedido pronto para o WhatsApp.",
-    "palette": ["#CC2914", "#1F0F07", "#F5B51C", "#FFF1DC"],
-    "technologies": ["HTML", "CSS", "JavaScript", "GSAP"],
+    "palette": [
+      "#CC2914",
+      "#1F0F07",
+      "#F5B51C",
+      "#FFF1DC"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GSAP"
+    ],
     "liveUrl": "https://tijolo-demo.vercel.app"
   },
   {
@@ -13,8 +23,17 @@
     "name": "Estúdio Meia-Água",
     "niche": "Escritório de arquitetura",
     "summary": "Uma maquete 3D muda de luz conforme a hora do dia escolhida, abre em camadas com a rolagem e acende à noite no contato. Os projetos mostram a planta com um toque.",
-    "palette": ["#F6A24B", "#1D1A4A", "#F8C93F", "#1D2257"],
-    "technologies": ["HTML", "CSS", "JavaScript"],
+    "palette": [
+      "#F6A24B",
+      "#1D1A4A",
+      "#F8C93F",
+      "#1D2257"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "liveUrl": "https://meia-agua-demo.vercel.app"
   },
   {
@@ -22,17 +41,56 @@
     "name": "Quina",
     "niche": "Barbearia",
     "summary": "No espelho da primeira tela o corte muda conforme o cliente escolhe o serviço, o poste de barbeiro gira com o scroll e a agenda monta a mensagem do horário para o WhatsApp.",
-    "palette": ["#0E3B2E", "#D6A84A", "#EEF1EC", "#8E2424"],
-    "technologies": ["HTML", "CSS", "JavaScript", "GSAP"],
-    "liveUrl": null
+    "palette": [
+      "#0E3B2E",
+      "#D6A84A",
+      "#EEF1EC",
+      "#8E2424"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GSAP"
+    ],
+    "liveUrl": "https://quina-demo.vercel.app"
   },
   {
     "slug": "anilha",
     "name": "Anilha",
     "niche": "Academia",
     "summary": "A barra da primeira tela recebe as anilhas enquanto a página rola, um gráfico mostra os horários mais vazios e o montador de plano vira um pedido de aula experimental.",
-    "palette": ["#F4F2EC", "#D7261E", "#1F4FD1", "#F2C11B"],
-    "technologies": ["HTML", "CSS", "JavaScript", "GSAP"],
-    "liveUrl": null
+    "palette": [
+      "#F4F2EC",
+      "#D7261E",
+      "#1F4FD1",
+      "#F2C11B"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GSAP"
+    ],
+    "liveUrl": "https://anilha-demo-theta.vercel.app"
+  },
+  {
+    "slug": "decalque",
+    "name": "Decalque",
+    "niche": "Estúdio de tatuagem",
+    "summary": "Um desenho em traço fino se faz na primeira tela e, com o scroll, passa de decalque roxo a tinta preta e sombra, contando as etapas da tatuagem. O orçamento junta estilo, local e tamanho numa mensagem para o WhatsApp.",
+    "palette": [
+      "#4B2FC2",
+      "#F3F1F6",
+      "#141218",
+      "#D9392A"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GSAP"
+    ],
+    "liveUrl": "https://decalque-demo.vercel.app"
   }
 ]
