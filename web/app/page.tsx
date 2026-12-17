@@ -5,6 +5,7 @@ import { Block } from "@/components/Block";
 import { ContactForm } from "@/components/ContactForm";
 import { underlayers } from "@/lib/underlayer";
 import {
+  clientSites,
   education,
   educationStatusLabel,
   otherTechnologies,
@@ -124,6 +125,56 @@ export default function Home() {
                 </Link>
               </p>
               <p className="text-muted lg:pt-1">{project.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </Block>
+
+      <Block id="sites" title="Sites para clientes">
+        <div className={`${sectionGap} ${twoColumns} gap-y-4`}>
+          <p className="max-w-[38em] text-[clamp(1.0625rem,1.4vw,1.25rem)] leading-normal lg:col-start-2">
+            Também faço sites para pequenos negócios. Estes são demonstrações com marcas fictícias, para
+            mostrar o que um site pode fazer por quem vende. Quer um assim?{" "}
+            <Link href="/#contato" className="link">
+              Fale comigo
+            </Link>
+            .
+          </p>
+        </div>
+
+        <ul className="mt-8">
+          {clientSites.map((site) => (
+            <li key={site.slug} className={`${twoColumns} gap-y-4 border-t border-rule py-8`}>
+              <div className="lg:col-start-2">
+                <h3 className="display-3">{site.name}</h3>
+                <p className="mt-4 max-w-[38em] text-[clamp(1.0625rem,1.4vw,1.25rem)] leading-normal">
+                  {site.summary}
+                </p>
+                <p className="mt-5">
+                  <a
+                    href={site.liveUrl}
+                    className="link inline-block py-1 font-mono text-[0.8125rem]"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Abrir o site ${site.name} (abre em nova aba)`}
+                  >
+                    Abrir o site <span aria-hidden="true">↗</span>
+                  </a>
+                </p>
+              </div>
+
+              <div className="grid content-start gap-3 lg:col-start-1 lg:row-start-1">
+                {/* Amostra das cores do site: uma faixa por cor, como um mostruário de tinta. */}
+                <div aria-hidden="true" className="flex h-12 max-w-56 border border-ink">
+                  {site.palette.map((color) => (
+                    <span key={color} className="flex-1" style={{ backgroundColor: color }} />
+                  ))}
+                </div>
+                <p className="label">{site.niche}</p>
+                <p className="font-mono text-[0.8125rem] leading-[1.8] text-muted">
+                  {site.technologies.join(" · ")}
+                </p>
+              </div>
             </li>
           ))}
         </ul>

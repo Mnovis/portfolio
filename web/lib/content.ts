@@ -3,6 +3,7 @@
 import educationJson from "../../content/education.json";
 import profileJson from "../../content/profile.json";
 import projectsJson from "../../content/projects.json";
+import sitesJson from "../../content/sites.json";
 import technologiesJson from "../../content/technologies.json";
 
 export type Status = "Done" | "InProgress";
@@ -35,9 +36,28 @@ export type Technology = {
   projects: Project[];
 };
 
+/**
+ * Site feito como demonstração para clientes de freela (marca fictícia). Só o site lê
+ * content/sites.json: a API não tem rota para ele.
+ */
+export type ClientSite = {
+  slug: string;
+  name: string;
+  niche: string;
+  summary: string;
+  /** Cores principais do site, na ordem em que aparecem na amostra. */
+  palette: string[];
+  technologies: string[];
+  /** Sem endereço, o site ainda não foi publicado e não aparece na página. */
+  liveUrl: string | null;
+};
+
 export const profile = profileJson;
 export const projects = projectsJson as Project[];
 export const education = educationJson as EducationItem[];
+export const clientSites = (sitesJson as ClientSite[]).filter(
+  (site): site is ClientSite & { liveUrl: string } => site.liveUrl !== null,
+);
 
 // Endereço público do site: o mesmo link que aparece no projeto "portfolio".
 // Trocou de domínio? Basta mudar em content/projects.json.
