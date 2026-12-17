@@ -117,7 +117,7 @@ export default function Home() {
 
         <h3 className="label mt-12 mb-2 text-muted">Sites para clientes</h3>
         <p className="mb-4 max-w-[38em] text-muted">
-          Demonstrações com marcas fictícias, para mostrar o que um site pode fazer por um pequeno negócio.
+          Também faço sites para pequenos negócios. A vitrine reúne as demonstrações, todas com marcas fictícias.
         </p>
         <ul>
           {clientSites.map((site) => (
